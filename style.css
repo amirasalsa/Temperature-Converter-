@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap');
+
+body {
+  background: #fff;
+  color: #222;
+  font-family: 'Comic Neue', cursive;
+  text-align: center;
+  padding: 50px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.flame {
+  font-size: 40px;
+}
+
+input, select {
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+button {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #d62828;
+}
+
+.result {
+  font-size: 30px;
+  margin-top: 25px;
+  text-shadow: 2px 2px 5px #ccc;
+}
+
+.result span {
+  font-weight: bold;
+}
